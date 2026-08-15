@@ -10,7 +10,7 @@
 - Machine Learning
 - Data Analysis
 - Statistics
-- PowerBI
+- Tableau
 - GitHub
 
 ## 📫 Connect with me
